@@ -1,0 +1,6 @@
+{
+  "name": "MTQ Darul Abidin Keuangan",
+  "description": "Aplikasi penginputan & pelaporan keuangan santri, pengeluaran kas MTQ/Donatur, kwitansi WhatsApp, kartu kendali, serta panduan & generator Excel, Google Sheets & Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
